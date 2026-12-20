@@ -784,7 +784,7 @@ a:active,.store:active,.go:active,a.tel:active{opacity:.72}
 </script>
 </head>
 <body>
-<!-- GL INTRO v3 -->
+<!-- GL INTRO v3.1 -->
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 #gl-intro{position:fixed;inset:0;z-index:9999;overflow:hidden;color:#fff;perspective:1200px;font-family:'Pretendard Variable',Pretendard,sans-serif;background:transparent}
@@ -840,7 +840,11 @@ a:active,.store:active,.go:active,a.tel:active{opacity:.72}
 #gl-intro .gx-g-mono{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:min(13vmin,88px);line-height:1;background:linear-gradient(100deg,#B8924A,#F3E3BA 45%,#C9A961 70%,#8A6A2C);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.02em;animation:gxBreath 3.2s ease-in-out infinite}
 #gl-intro .gx-g-line{width:min(40vw,220px);height:1px;margin:min(4vmin,26px) auto;background:linear-gradient(90deg,transparent,#C9A961,transparent)}
 #gl-intro .gx-g-btn{min-height:52px;padding:0 38px;border:1px solid rgba(201,169,97,.7);border-radius:0;background:transparent;color:#F3E3BA;font:400 15px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.6em;padding-left:calc(38px + .6em);cursor:pointer;transition:background .3s,color .3s}
-#gl-intro .gx-g-btn:hover,#gl-intro .gx-g-btn:focus-visible{background:#C9A961;color:#04091A;outline:none}
+#gl-intro .gx-g-btn{position:relative;overflow:hidden;animation:gxBlink 1.3s ease-in-out infinite}
+#gl-intro .gx-g-btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,250,232,.75),transparent);transform:skewX(-20deg);animation:gxSweep 2.6s ease-in-out infinite}
+#gl-intro .gx-g-btn:hover,#gl-intro .gx-g-btn:focus-visible{outline:none}
+@keyframes gxBlink{0%,100%{background:rgba(201,169,97,.08);color:#F3E3BA;border-color:rgba(201,169,97,.6);box-shadow:0 0 0 rgba(201,169,97,0)}50%{background:#D4B26A;color:#04091A;border-color:#F3E3BA;box-shadow:0 0 26px 4px rgba(212,178,106,.65),0 0 60px rgba(212,178,106,.3)}}
+@keyframes gxSweep{0%,55%{left:-60%}100%{left:130%}}
 #gl-intro .gx-g-ko{margin-top:18px;font-family:'Noto Serif KR',serif;font-size:12px;letter-spacing:.5em;padding-left:.5em;color:rgba(255,255,255,.5)}
 #gl-intro .gx-g-hint{margin-top:10px;font-size:11px;letter-spacing:.2em;color:rgba(231,217,180,.45)}
 @keyframes gxBreath{50%{opacity:.7}}
@@ -894,7 +898,7 @@ a:active,.store:active,.go:active,a.tel:active{opacity:.72}
   window.__glIntroStop=function(){done=true;};
 })();
 </script>
-<!-- /GL INTRO v3 -->
+<!-- /GL INTRO v3.1 -->
 
 <a class="skip" href="#main">본문 바로가기</a>
 
