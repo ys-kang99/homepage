@@ -770,6 +770,14 @@ a:active,.store:active,.go:active,a.tel:active{opacity:.72}
 
 .pin-site{margin-top:28px}
 .pin-site .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px}
+
+.hero-idx li,.org li{position:relative}
+.hero-idx li a.site-mini,.org li a.site-mini{position:absolute;display:inline-flex;align-items:center;gap:4px;min-height:44px;width:auto;height:auto;margin:0;padding:0 2px;border:0;background:none;box-shadow:none;font-size:13px;font-weight:600;line-height:1.2;text-decoration:underline;text-underline-offset:4px;white-space:nowrap;z-index:2}
+.hero-idx li a.site-mini{top:12px;right:0;color:var(--gold)}
+.org li a.site-mini{top:16px;right:clamp(14px,2vw,24px);color:var(--gold-t,#8a6d2b)}
+.hero-idx li a.site-mini::before,.hero-idx li a.site-mini::after,.org li a.site-mini::before,.org li a.site-mini::after{display:none!important;content:none!important}
+.hero-idx li a.site-mini span,.org li a.site-mini span{display:inline;margin:0;padding:0;font:inherit;color:inherit;letter-spacing:0}
+.hero-idx li a.site-mini span.vh,.org li a.site-mini span.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"지엘홀딩스","legalName":"주식회사 지엘홀딩스","alternateName":"GL HOLDINGS","url":"https://glholdings.kr/","description":"스포츠 시설을 직접 운영하는 그룹. 오렌지골프존 직영 골프 아카데미, 골프장 네트워크, 프리미엄 휘트니스 위탁 운영, 스크린 파크골프 ‘핀파크’ 전국 총판.","email":"glholdings@glholdings.kr","telephone":"+82-10-2786-1771","address":{"@type":"PostalAddress","streetAddress":"천천로 100, 5층","addressLocality":"수원시 장안구","addressRegion":"경기도","addressCountry":"KR"}}
@@ -838,7 +846,7 @@ a:active,.store:active,.go:active,a.tel:active{opacity:.72}
       <li><a href="#orange"><em>01</em><b>오렌지골프존</b><span>직영 골프 아카데미</span></a></li>
       <li><a href="#cc"><em>02</em><b>대형 컨트리클럽</b><span>파트너 골프장</span></a></li>
       <li><a href="#concorde"><em>03</em><b>스타필드 수원 콩코드</b><span>프리미엄 휘트니스</span></a></li>
-      <li><a href="#pinpark"><em>04</em><b>핀파크골프</b><span>스크린 파크골프 전국 총판</span></a></li>
+      <li><a href="#pinpark"><em>04</em><b>핀파크골프</b><span>스크린 파크골프 전국 총판</span></a><a class="site-mini" href="https://screen-parkgolf.com" target="_blank" rel="noopener">홈페이지 바로가기 <span aria-hidden="true">↗</span><span class="vh"> (새 창에서 열림)</span></a></li>
     </ol>
   </div>
 </section>
@@ -901,7 +909,7 @@ a:active,.store:active,.go:active,a.tel:active{opacity:.72}
         <li><a href="#orange"><em>01</em><span class="nm">골프 아카데미</span><b>오렌지골프존</b><span class="ty">직영</span><span class="now">13개 매장 운영 중</span><span class="org-go">자세히 보기 <span aria-hidden="true">→</span></span></a></li>
         <li><a href="#cc"><em>02</em><span class="nm">골프장 네트워크</span><b>대형 컨트리클럽</b><span class="ty">파트너십</span><span class="now">협력 확대 중</span><span class="org-go">자세히 보기 <span aria-hidden="true">→</span></span></a></li>
         <li><a href="#concorde"><em>03</em><span class="nm">프리미엄 휘트니스</span><b>스타필드 수원 콩코드</b><span class="ty">위탁 운영</span><span class="now">2027년 1월 운영 개시</span><span class="org-go">자세히 보기 <span aria-hidden="true">→</span></span></a></li>
-        <li><a href="#pinpark"><em>04</em><span class="nm">스크린 파크골프</span><b>핀파크골프</b><span class="ty">전국 총판 · 직영 시공</span><span class="now">도입 문의 접수 중</span><span class="org-go">자세히 보기 <span aria-hidden="true">→</span></span></a></li>
+        <li><a href="#pinpark"><em>04</em><span class="nm">스크린 파크골프</span><b>핀파크골프</b><span class="ty">전국 총판 · 직영 시공</span><span class="now">도입 문의 접수 중</span><span class="org-go">자세히 보기 <span aria-hidden="true">→</span></span></a><a class="site-mini" href="https://screen-parkgolf.com" target="_blank" rel="noopener">홈페이지 <span aria-hidden="true">↗</span><span class="vh"> (새 창에서 열림)</span></a></li>
       </ol>
     </div>
     
